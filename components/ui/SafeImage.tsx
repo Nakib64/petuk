@@ -24,7 +24,10 @@ export default function SafeImage({
     }, [src]);
 
     return (
-        <div className={cn("relative overflow-hidden bg-muted/30", className)}>
+        <div className={cn(
+            "relative overflow-hidden bg-muted/30",
+            props.fill && "w-full h-full"
+        )}>
             {/* Subtle Shimmer */}
             {isLoading && (
                 <div className="absolute inset-0 z-10">
@@ -39,7 +42,8 @@ export default function SafeImage({
                 alt={alt}
                 className={cn(
                     "duration-1000 ease-out transition-all",
-                    isLoading ? "scale-105 blur-md grayscale brightness-90" : "scale-100 blur-0 grayscale-0 brightness-100"
+                    isLoading ? "scale-105 blur-md grayscale brightness-90" : "scale-100 blur-0 grayscale-0 brightness-100",
+                    className
                 )}
                 onLoad={() => setIsLoading(false)}
                 onError={() => {

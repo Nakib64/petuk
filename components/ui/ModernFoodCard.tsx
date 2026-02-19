@@ -19,7 +19,7 @@ export default function ModernFoodCard({ item, className }: ModernFoodCardProps)
             transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
             className={cn("group h-full", className)}
         >
-            <Card className="relative h-full overflow-hidden border-0 bg-transparent glass-card rounded-[2rem] transition-all duration-500">
+            <Card className="relative h-full p-0 overflow-hidden border-0 bg-transparent glass-card rounded-[2rem] transition-all duration-500">
                 <CardContent className="p-0 flex flex-col h-full">
                     {/* Image Container */}
                     <div className="relative w-full aspect-[16/11] overflow-hidden">

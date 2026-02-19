@@ -1,4 +1,4 @@
-import Image from "next/image";
+import SafeImage from "@/components/ui/SafeImage";
 import AnimatedSection from "@/components/ui/AnimatedSection";
 import SectionHeader from "@/components/ui/SectionHeader";
 
@@ -59,6 +59,36 @@ const galleryImages = [
         tall: false,
     },
     {
+        src: "https://images.unsplash.com/photo-1626074353765-517a681e40be?w=800&q=80",
+        alt: "Gourmet scallop appetizer",
+        tall: false,
+    },
+    {
+        src: "https://images.unsplash.com/photo-1550966841-3ee7adac1af8?w=800&q=80",
+        alt: "Elegant restaurant seating",
+        tall: true,
+    },
+    {
+        src: "https://images.unsplash.com/photo-1590846406792-0adc7f938f1d?w=800&q=80",
+        alt: "Chef plating a dish",
+        tall: true,
+    },
+    {
+        src: "https://images.unsplash.com/photo-1551024709-8f23befc6f87?w=800&q=80",
+        alt: "Barista crafting a cocktail",
+        tall: false,
+    },
+    {
+        src: "https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?w=800&q=80",
+        alt: "Signature fine dining",
+        tall: true,
+    },
+    {
+        src: "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=800&q=80",
+        alt: "Artisan seasonal salad",
+        tall: false,
+    },
+    {
         src: "https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=800&q=80",
         alt: "Chef's special curry",
         tall: false,
@@ -82,7 +112,7 @@ export default function GalleryGrid() {
                     {galleryImages.map((img, i) => (
                         <AnimatedSection key={i} delay={i * 0.05} className="break-inside-avoid">
                             <div className="group relative overflow-hidden rounded-[2.5rem] border border-white/5 shadow-2xl bg-white/5 backdrop-blur-sm">
-                                <Image
+                                <SafeImage
                                     src={img.src}
                                     alt={img.alt}
                                     width={600}
